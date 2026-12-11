@@ -13,3 +13,7 @@ Run:
 ```sh
 python3 main.py
 ```
+
+## Verification
+
+Entry is 129 characters, inside the 199-character limit. Output is deterministic; no network, no randomness, stdlib only.
