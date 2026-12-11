@@ -1,3 +1,5 @@
+"""Write the honest restart popup entry to the output file."""
+
 import os
 
 
